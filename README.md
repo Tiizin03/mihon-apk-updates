@@ -11,4 +11,4 @@ Este repositório contém as atualizações do aplicativo **CapyManga**.
 
 ## Releases
 
-- [v1.0.0]([https://github.com/Tiizin03/mihon-apk-updates/releases/tag/v0.1.0]) - Versão inicial
+- [v0.1.0]([https://github.com/Tiizin03/mihon-apk-updates/releases/tag/v0.1.0]) - Versão inicial
